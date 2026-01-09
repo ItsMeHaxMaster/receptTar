@@ -1,16 +1,105 @@
-# React + Vite
+# ☕ Recipe Collection
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive web application for browsing and searching recipes built with React and Bootstrap.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🏠 **Home Page** - Welcome page with feature highlights
+- 📖 **Recipe Browser** - View all available recipes in a beautiful card layout
+- 🔍 **Search Functionality** - Filter recipes by ID
+- 🎨 **Bootstrap Styling** - Clean, responsive design using Bootstrap 5
+- 🌐 **SPA Navigation** - Smooth navigation with React Router
+- 📱 **Fully Responsive** - Works on desktop, tablet, and mobile devices
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** - UI library
+- **React Router** - Client-side routing
+- **Bootstrap 5** - CSS framework
+- **Vite** - Build tool and development server
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/ItsMeHaxMaster/receptTar.git
+cd receptTar
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Start the development server:
+
+```bash
+npm run dev
+```
+
+4. Open your browser and navigate to `http://localhost:5173`
+
+## Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## Project Structure
+
+```
+src/
+├── layout/
+│   ├── Navbar.jsx    # Navigation bar
+│   ├── Main.jsx      # Main content area with routes
+│   └── Footer.jsx    # Footer component
+├── pages/
+│   ├── Home.jsx      # Home page
+│   ├── Recipes.jsx   # Recipe list page
+│   └── Error.jsx     # 404 error page
+└── App.jsx           # Root component
+```
+
+## License
+
+This project is open source and available under the MIT License.
+
+## Author
+
+**ItsMeHaxMaster**
+
+- 🌐 **SPA Navigation** - Smooth navigation with React Router
+- 📱 **Fully Responsive** - Works on desktop, tablet, and mobile devices
+
+## Technologies Used
+
+- **React** - UI library
+- **React Router** - Client-side routing
+- **Bootstrap 5** - CSS framework
+- **Vite** - Build tool and development server
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/ItsMeHaxMaster/receptTar.git
+cd receptTar
+```
